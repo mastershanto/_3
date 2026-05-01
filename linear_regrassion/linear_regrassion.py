@@ -36,6 +36,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
 
+import utils.transport
+import utils.session
 def load_data(as_frame: bool = True) -> tuple[pd.DataFrame, pd.Series]:
     ds = fetch_california_housing(as_frame=as_frame)
     X = ds.data
